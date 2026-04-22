@@ -1,0 +1,73 @@
+
+@import "tailwindcss";
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Modern color theme */
+  --primary: #4f46e5; /* Indigo-600 */
+  --primary-dark: #3730a3; /* Indigo-800 */
+  --accent: #06b6d4; /* Cyan-500 */
+  --accent-dark: #0e7490; /* Cyan-700 */
+  --success: #22c55e; /* Green-500 */
+  --warning: #f59e42; /* Orange-400 */
+  --danger: #ef4444; /* Red-500 */
+  --background: #f8fafc; /* Slate-50 */
+  --surface: #fff; /* White */
+  --muted: #64748b; /* Slate-500 */
+  --border: #e5e7eb; /* Gray-200 */
+}
+
+body {
+  background: var(--background);
+  color: var(--muted);
+}
+
+/* Example: override some Tailwind classes for a more custom look */
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+.btn-accent {
+  background: var(--accent);
+  color: #fff;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+.btn-accent:hover {
+  background: var(--accent-dark);
+}
+.card {
+  background: var(--surface);
+  border-radius: 1rem;
+  box-shadow: 0 2px 8px 0 rgba(0,0,0,0.04);
+  border: 1px solid var(--border);
+}
+.text-primary {
+  color: var(--primary);
+}
+.text-accent {
+  color: var(--accent);
+}
+.text-success {
+  color: var(--success);
+}
+.text-warning {
+  color: var(--warning);
+}
+.text-danger {
+  color: var(--danger);
+}
